@@ -1,3 +1,9 @@
+## Interactive portfolio demo
+
+[**Interactive adaptation — open in browser**](https://smriti2303.github.io/smriti-portfolio/demos/lab/?project=pdf)
+
+This is a browser-only, synthetic-data demonstration of the project concept. It is not a deployment of the original backend, database or model. [View the complete project library](https://smriti2303.github.io/smriti-portfolio/#all).
+
 # 🤖 PDF Query Chatbot (Offline)
 
 A local AI chatbot that allows users to upload PDFs and ask questions based on the document content. Perfect for querying tenders, reports, contracts, or any official documents using LLM intelligence — all running **offline**.
